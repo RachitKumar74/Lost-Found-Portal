@@ -170,7 +170,7 @@ npm start
 
 GitHub: https://github.com/RachitKumar74
 
-LinkedIn: Your LinkedIn Profile
+LinkedIn: https://www.linkedin.com/in/rachit-kumar-7748782b5/
 
 ---
 
